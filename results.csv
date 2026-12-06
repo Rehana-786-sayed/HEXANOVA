@@ -1,0 +1,95 @@
+task_id,chart_type,difficulty,numbers_shown,qtype,question,answer,ai_reply,correct
+chart_000_q0,bar,hard,False,count,How many categories are shown in this chart? Answer with a number only.,9,9,1
+chart_000_q1,bar,hard,False,max,Which category has the largest value? Answer with the category name only.,Grapes,Grapes,1
+chart_000_q2,bar,hard,False,min,Which category has the smallest value? Answer with the category name only.,Guava,Guava,1
+chart_000_q3,bar,hard,False,compare,"Which is larger, Banana or Orange? Answer with the category name only.",Banana,Banana,1
+chart_000_q4,bar,hard,False,read_value,What is the value of Guava? Answer with a number only.,33,33,1
+chart_001_q0,hbar,medium,True,count,How many categories are shown in this chart? Answer with a number only.,6,6,1
+chart_001_q1,hbar,medium,True,max,Which category has the largest value? Answer with the category name only.,Chennai,Chennai,1
+chart_001_q2,hbar,medium,True,min,Which category has the smallest value? Answer with the category name only.,Karur,Karur,1
+chart_001_q3,hbar,medium,True,compare,"Which is larger, Madurai or Salem? Answer with the category name only.",Madurai,Madurai,1
+chart_001_q4,hbar,medium,True,read_value,What is the value of Karur? Answer with a number only.,10,10,1
+chart_002_q0,line,hard,False,count,How many categories are shown in this chart? Answer with a number only.,7,7,1
+chart_002_q1,line,hard,False,max,Which category has the largest value? Answer with the category name only.,Theni,Theni,1
+chart_002_q2,line,hard,False,min,Which category has the smallest value? Answer with the category name only.,Ooty,Ooty,1
+chart_002_q3,line,hard,False,compare,"Which is larger, Madurai or Karur? Answer with the category name only.",Madurai,Madurai,1
+chart_002_q4,line,hard,False,read_value,What is the value of Trichy? Answer with a number only.,90,90,1
+chart_003_q0,pie,easy,False,count,How many categories are shown in this chart? Answer with a number only.,4,4,1
+chart_003_q1,pie,easy,False,max,Which category has the largest value? Answer with the category name only.,Jun,Jun,1
+chart_003_q2,pie,easy,False,min,Which category has the smallest value? Answer with the category name only.,Apr,Apr,1
+chart_003_q3,pie,easy,False,compare,"Which is larger, Jul or Jun? Answer with the category name only.",Jun,Jun,1
+chart_004_q0,pie,easy,False,count,How many categories are shown in this chart? Answer with a number only.,4,4,1
+chart_004_q1,pie,easy,False,max,Which category has the largest value? Answer with the category name only.,Mango,Mango,1
+chart_004_q2,pie,easy,False,min,Which category has the smallest value? Answer with the category name only.,Banana,Banana,1
+chart_004_q3,pie,easy,False,compare,"Which is larger, Cherry or Banana? Answer with the category name only.",Cherry,Cherry,1
+chart_005_q0,line,hard,False,count,How many categories are shown in this chart? Answer with a number only.,8,8,1
+chart_005_q1,line,hard,False,max,Which category has the largest value? Answer with the category name only.,Chem,Chem,1
+chart_005_q2,line,hard,False,min,Which category has the smallest value? Answer with the category name only.,EEE,EEE,1
+chart_005_q3,line,hard,False,compare,"Which is larger, ECE or Mech? Answer with the category name only.",ECE,Mech,0
+chart_005_q4,line,hard,False,read_value,What is the value of Chem? Answer with a number only.,84,84,1
+chart_006_q0,line,medium,True,count,How many categories are shown in this chart? Answer with a number only.,6,6,1
+chart_006_q1,line,medium,True,max,Which category has the largest value? Answer with the category name only.,Chennai,Chennai,1
+chart_006_q2,line,medium,True,min,Which category has the smallest value? Answer with the category name only.,Erode,Erode,1
+chart_006_q3,line,medium,True,compare,"Which is larger, Ooty or Salem? Answer with the category name only.",Salem,Salem,1
+chart_006_q4,line,medium,True,read_value,What is the value of Salem? Answer with a number only.,69,69,1
+chart_007_q0,line,medium,False,count,How many categories are shown in this chart? Answer with a number only.,5,5,1
+chart_007_q1,line,medium,False,max,Which category has the largest value? Answer with the category name only.,Banana,Banana,1
+chart_007_q2,line,medium,False,min,Which category has the smallest value? Answer with the category name only.,Guava,Guava,1
+chart_007_q3,line,medium,False,compare,"Which is larger, Kiwi or Banana? Answer with the category name only.",Banana,Banana,1
+chart_007_q4,line,medium,False,read_value,What is the value of Banana? Answer with a number only.,90,90,1
+chart_008_q0,hbar,easy,True,count,How many categories are shown in this chart? Answer with a number only.,3,3,1
+chart_008_q1,hbar,easy,True,max,Which category has the largest value? Answer with the category name only.,Mar,Mar,1
+chart_008_q2,hbar,easy,True,min,Which category has the smallest value? Answer with the category name only.,Jun,Jun,1
+chart_008_q3,hbar,easy,True,compare,"Which is larger, Mar or Jun? Answer with the category name only.",Mar,Mar,1
+chart_008_q4,hbar,easy,True,read_value,What is the value of Jun? Answer with a number only.,29,29,1
+chart_009_q0,pie,hard,True,count,How many categories are shown in this chart? Answer with a number only.,7,7,1
+chart_009_q1,pie,hard,True,max,Which category has the largest value? Answer with the category name only.,IT,IT,1
+chart_009_q2,pie,hard,True,min,Which category has the smallest value? Answer with the category name only.,AIML,AIML,1
+chart_009_q3,pie,hard,True,compare,"Which is larger, AIML or IT? Answer with the category name only.",IT,IT,1
+chart_010_q0,hbar,hard,False,count,How many categories are shown in this chart? Answer with a number only.,10,10,1
+chart_010_q1,hbar,hard,False,max,Which category has the largest value? Answer with the category name only.,Mech,Mech,1
+chart_010_q2,hbar,hard,False,min,Which category has the smallest value? Answer with the category name only.,Civil,Civil,1
+chart_010_q3,hbar,hard,False,compare,"Which is larger, ECE or EEE? Answer with the category name only.",ECE,ECE,1
+chart_010_q4,hbar,hard,False,read_value,What is the value of EEE? Answer with a number only.,41,41,1
+chart_011_q0,hbar,medium,False,count,How many categories are shown in this chart? Answer with a number only.,5,5,1
+chart_011_q1,hbar,medium,False,max,Which category has the largest value? Answer with the category name only.,May,May,1
+chart_011_q2,hbar,medium,False,min,Which category has the smallest value? Answer with the category name only.,Jan,Jan,1
+chart_011_q3,hbar,medium,False,compare,"Which is larger, Oct or Jun? Answer with the category name only.",Jun,Jun,1
+chart_011_q4,hbar,medium,False,read_value,What is the value of Jan? Answer with a number only.,5,5,1
+chart_012_q0,hbar,hard,True,count,How many categories are shown in this chart? Answer with a number only.,10,10,1
+chart_012_q1,hbar,hard,True,max,Which category has the largest value? Answer with the category name only.,Cherry,Cherry,1
+chart_012_q2,hbar,hard,True,min,Which category has the smallest value? Answer with the category name only.,Mango,Mango,1
+chart_012_q3,hbar,hard,True,compare,"Which is larger, Kiwi or Cherry? Answer with the category name only.",Cherry,Cherry,1
+chart_012_q4,hbar,hard,True,read_value,What is the value of Banana? Answer with a number only.,15,15,1
+chart_013_q0,pie,easy,False,count,How many categories are shown in this chart? Answer with a number only.,3,3,1
+chart_013_q1,pie,easy,False,max,Which category has the largest value? Answer with the category name only.,Jul,Jul,1
+chart_013_q2,pie,easy,False,min,Which category has the smallest value? Answer with the category name only.,Oct,Oct,1
+chart_013_q3,pie,easy,False,compare,"Which is larger, Aug or Oct? Answer with the category name only.",Aug,Aug,1
+chart_014_q0,hbar,medium,True,count,How many categories are shown in this chart? Answer with a number only.,6,6,1
+chart_014_q1,hbar,medium,True,max,Which category has the largest value? Answer with the category name only.,Jul,Jul,1
+chart_014_q2,hbar,medium,True,min,Which category has the smallest value? Answer with the category name only.,May,May,1
+chart_014_q3,hbar,medium,True,compare,"Which is larger, Apr or Jun? Answer with the category name only.",Jun,Jun,1
+chart_014_q4,hbar,medium,True,read_value,What is the value of Sep? Answer with a number only.,57,57,1
+chart_015_q0,pie,hard,True,count,How many categories are shown in this chart? Answer with a number only.,7,6,0
+chart_015_q1,pie,hard,True,max,Which category has the largest value? Answer with the category name only.,Feb,Feb,1
+chart_015_q2,pie,hard,True,min,Which category has the smallest value? Answer with the category name only.,Oct,Oct,1
+chart_015_q3,pie,hard,True,compare,"Which is larger, Apr or Oct? Answer with the category name only.",Apr,Apr,1
+chart_016_q0,pie,hard,True,count,How many categories are shown in this chart? Answer with a number only.,9,9,1
+chart_016_q1,pie,hard,True,max,Which category has the largest value? Answer with the category name only.,ECE,ECE,1
+chart_016_q2,pie,hard,True,min,Which category has the smallest value? Answer with the category name only.,Mech,Mech,1
+chart_016_q3,pie,hard,True,compare,"Which is larger, Civil or CSE? Answer with the category name only.",Civil,Civil,1
+chart_017_q0,line,easy,True,count,How many categories are shown in this chart? Answer with a number only.,3,3,1
+chart_017_q1,line,easy,True,max,Which category has the largest value? Answer with the category name only.,Cherry,Cherry,1
+chart_017_q2,line,easy,True,min,Which category has the smallest value? Answer with the category name only.,Mango,Mango,1
+chart_017_q3,line,easy,True,compare,"Which is larger, Cherry or Orange? Answer with the category name only.",Cherry,Cherry,1
+chart_017_q4,line,easy,True,read_value,What is the value of Cherry? Answer with a number only.,71,71,1
+chart_018_q0,bar,hard,True,count,How many categories are shown in this chart? Answer with a number only.,8,8,1
+chart_018_q1,bar,hard,True,max,Which category has the largest value? Answer with the category name only.,Lemon,Lemon,1
+chart_018_q2,bar,hard,True,min,Which category has the smallest value? Answer with the category name only.,Grapes,Grapes,1
+chart_018_q3,bar,hard,True,compare,"Which is larger, Orange or Papaya? Answer with the category name only.",Orange,Orange,1
+chart_018_q4,bar,hard,True,read_value,What is the value of Kiwi? Answer with a number only.,9,9,1
+chart_019_q0,hbar,easy,False,count,How many categories are shown in this chart? Answer with a number only.,3,3,1
+chart_019_q1,hbar,easy,False,max,Which category has the largest value? Answer with the category name only.,IT,IT,1
+chart_019_q2,hbar,easy,False,min,Which category has the smallest value? Answer with the category name only.,CSE,CSE,1
+chart_019_q3,hbar,easy,False,compare,"Which is larger, IT or EEE? Answer with the category name only.",IT,IT,1
+chart_019_q4,hbar,easy,False,read_value,What is the value of CSE? Answer with a number only.,24,24,1

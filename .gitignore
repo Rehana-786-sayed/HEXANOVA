@@ -1,0 +1,5 @@
+output/
+results_test/
+__pycache__/
+.env
+*.key
